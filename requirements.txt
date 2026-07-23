@@ -1,0 +1,7 @@
+langgraph
+langchain-google-genai
+google-generativeai
+arxiv
+pydantic
+python-dotenv
+pyyaml
