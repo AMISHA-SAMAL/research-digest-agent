@@ -5,3 +5,4 @@ arxiv
 pydantic
 python-dotenv
 pyyaml
+sentence-transformers
